@@ -1,6 +1,6 @@
 {
   "name": "korean-ekyc",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "신분증과 얼굴 촬영으로 비대면 본인확인을 하는 Node.js 라이브러리 | Run remote identity verification with an ID photo and a selfie capture.",
   "keywords": [
     "korean",
