@@ -1,0 +1,53 @@
+{
+  "name": "korean-ekyc",
+  "version": "1.0.0",
+  "description": "신분증과 얼굴 촬영으로 비대면 본인확인을 하는 Node.js 라이브러리 | Run remote identity verification with an ID photo and a selfie capture.",
+  "keywords": [
+    "korean",
+    "korea",
+    "ekyc",
+    "kyc",
+    "remote-identity-verification",
+    "face-verification",
+    "비대면본인확인",
+    "eKYC",
+    "신분증촬영",
+    "얼굴인증",
+    "본인인증",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/kyc_verify?utm_source=npm&utm_medium=lib&utm_campaign=korean-ekyc",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-ekyc.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-ekyc/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
